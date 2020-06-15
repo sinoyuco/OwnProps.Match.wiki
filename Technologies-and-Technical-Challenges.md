@@ -1,3 +1,5 @@
-1. Creating a custom map with the Google Maps API will be difficult
-2. Getting our user to traverse said map and have access to the games on the map will be a challenge
-3. persisting location on the map will also be a challenge
+1. Creating notifications for when users have been matched to each other.
+2. Figuring out how to implement multi-step sign-up form.
+3. Implementing tinder swipe animation.
+4. Filtering users based on primary language.
+5. Implementing Google Maps if time allows it.
