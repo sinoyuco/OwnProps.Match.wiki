@@ -5,30 +5,30 @@ Sinan - backend
 ***
 # Day 1
 * Sinan - backend auth
-* Hira - signup form
-* Karl - splash
-* Oleks - work on backend for custom map/deploy to heroku
+* Hira - Designing multi-forms.
+* Karl - splash / designing multi-forms
+* Oleks - work on backend for users
 ***
 # Day 2
-* Sinan - finish backend maps, begin backend for custom emopet
-* Hira - design map frontend
-* Karl - design emopets
-* Oleks - backend games
+* Sinan - finish backend auth, begin backend for user matching
+* Hira - working on profile styling
+* Karl - finishing design for multi-forms
+* Oleks - Help where needed
 ***
 # Day 3
-* Sinan - continue backend games
-* Hira - begin working on frontend games
-* Karl - design frontend maps
-* Oleks - debugging maps/help where needed on maps
+* Sinan - Figuring out notifications on the backend
+* Hira - Figuring out notifications on the frontend
+* Karl - General styling (where needed)
+* Oleks - Seeding users and profile information
 ***
 # Day 4
-* Sinan - finish backend games
-* Hira - frontend games
-* Karl - frontend games
-* Oleks - backend games
+* Sinan - Continue working on previous backend MVPs
+* Hira - Continue styling
+* Karl - Continue styling
+* Oleks - Continue working on previous backend MVPs
 ***
 # Day 5
-* Sinan - leaderboard backend
-* Hira - frontend games
-* Karl - frontend leaderboard
-* Oleks - help where needed
+* Sinan - Continue working on previous backend MVPs / Add map as bonus if time left
+* Hira - Continue styling
+* Karl - Continue styling
+* Oleks - Continue working on previous backend MVPs
