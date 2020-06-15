@@ -16,7 +16,7 @@ Sinan - backend
 * Oleks - Help where needed
 ***
 # Day 3
-* Sinan - Figuring out notifications on the backend
+* Sinan - Figuring out notifications on the backend / likes table
 * Hira - Figuring out notifications on the frontend
 * Karl - General styling (where needed)
 * Oleks - Seeding users and profile information
