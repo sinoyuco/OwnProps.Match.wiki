@@ -1,14 +1,13 @@
 MVPS
 ***
 1. User auth
-2. custom map
- - players will be able to traverse a custom map with their emopet and have access to the games.
-3. games
- - there will be 3 arcade style games that the user will be able to play.
- - games will be accented with traditional neopet styles
-4. custom pets
-- users will be allowed to design their own emopet choosing from various emopets/colors/qualities
-5. leaderboard
-- based on performance users’ scores will be recorded for the top three highest scores per game
+2. User Profile
+ - Users will have a profile that other users can see to get information about them.
+3. Cards
+ - User profiles are summarized on cards formed in decks that other users go through to find a good match.
+4. Filtering
+ - users can filter their deck by swiping.
+5. Google Maps API
+ - users will be able to select a location on the Google Maps API if they want to meet in person.
 6. heroku
 7. readme
