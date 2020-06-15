@@ -22,12 +22,12 @@ Sinan - backend
 * Oleks - Seeding users and profile information
 ***
 # Day 4
-* Sinan - Continue working on previous backend MVPs
+* Sinan - Work on the matching rate in the backend.
 * Hira - Continue styling
 * Karl - Continue styling
-* Oleks - Continue working on previous backend MVPs
+* Oleks - Continue working on previous backend MVPs // Work on the matching rate in the backend.
 ***
-# Day 5
+# Day 5 (until 1.30PM)
 * Sinan - Continue working on previous backend MVPs / Add map as bonus if time left
 * Hira - Continue styling
 * Karl - Continue styling
