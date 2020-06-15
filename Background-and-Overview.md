@@ -1,0 +1,1 @@
+Emopets is a spin on the classic Neopets website. We are making it come alive with an interactive map that allows users to see their emopet roam about. Users will be able to play classic games and compete for the number one spot on the leaderboard. Emopets is a simple aracde style web application that is surely a blast from the past for all users.
